@@ -1,0 +1,15 @@
+torch>=2.5.1
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+matplotlib==3.10.0
+pathos>=0.3.0
+PyWavelets==1.4.1
+shap>=0.45.0
+tqdm>=4.65.0
+pyyaml>=6.0
+einops>=0.7.0
+wfdb>=4.1.0
+h5py>=3.11.0
+torchinfo>=1.8.0
